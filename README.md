@@ -5,7 +5,35 @@
 
 ---
 
-## Table of Contents
+## ⚡ Repository Quick Access
+
+| Resource | File |
+|---|---|
+| 📊 Business Case Presentation | [Marketing Analytics Business Case](Marketing%20Analytics%20Business%20Case.pptx) |
+| 🐍 Python Data Validation | [Python Validation Script](Marketing_Analytics_Python_Data_Validation.py) |
+| 🗄️ SQL Data Validation | [SQL Validation Script](Marketing_Analytics_SQL_Data_Validation.sql) |
+| 📊 Power BI Dashboard | [Marketing Dashboard (.pbix)](Marketing_Dashboard.pbix) |
+| 🐍 Sentiment Analysis | [Sentiment Analysis Python Script](sentiment_analysis.py) |
+| 📄 Processed Sentiment Data | [Customer Reviews with Sentiment](fact_customer_reviews_with_sentiment.csv) |
+| 🗄️ Customer Dimension | [dim_customers.sql](dim_customers.sql) |
+| 🗄️ Product Dimension | [dim_products.sql](dim_products.sql) |
+| 🗄️ Customer Journey | [fact_customer_journey.sql](fact_customer_journey.sql) |
+| 🗄️ Customer Reviews | [fact_customer_reviews.sql](fact_customer_reviews.sql) |
+| 🗄️ Customer Engagement | [fact_engagement.data.sql](fact_engagement.data.sql) |
+| 🏗️ Architecture | [architecture.png](architecture.png) |
+| 🧩 Data Model | [data_model.png](data_model.png) |
+| 📊 Dashboard Overview | [dashboard1.png](dashboard1.png) |
+| 📈 Conversion Details | [dashboard2.png](dashboard2.png) |
+| 📣 Social Media Details | [dashboard3.png](dashboard3.png) |
+| ⭐ Customer Review Details | [dashboard4.png](dashboard4.png) |
+| 🧮 Sentiment Calculation | [sentiment_calculation.png](sentiment_calculation.png) |
+| 🏷️ Sentiment Categorization | [sentiment _categorization.png](<sentiment _categorization.png>) |
+| 📄 Sentiment CSV Output Preview | [sentiment_csv_output .png](<sentiment_csv_output .png>) |
+
+---
+
+## 📑 Table of Contents
+
 - 🏗️ [Architecture](#architecture)
 - 📌 [Business Problem Statement](#business-problem-statement)
 - 🗂️ [Project Overview](#project-overview)
@@ -26,9 +54,25 @@
 
 ## Architecture
 
-*Illustrates how SQL, Python, CSV, and Power BI are connected for marketing performance analytics.*
+*Illustrates how SQL Server, Python, processed CSV data, and Power BI are connected for marketing performance analytics.*
 
 ![Architecture](architecture.png)
+
+```text
+SQL Server Data
+      ↓
+SQL Data Preparation
+      ↓
+Python (Pandas & Sentiment Analysis)
+      ↓
+Processed CSV Data
+      ↓
+Power BI (Data Modeling & Dashboards)
+      ↓
+Data Validation
+      ↓
+Business Insights & Recommendations
+```
 
 ---
 
@@ -79,9 +123,9 @@ The repository files are maintained directly in the main project directory.
 ```text
 Marketing_Analytics/
 │
-├── Marketing Analytics Business Ca...
-├── Marketing_Analytics_Python_Da...
-├── Marketing_Analytics_SQL_Data_...
+├── Marketing Analytics Business Case.pptx
+├── Marketing_Analytics_Python_Data_Validation.py
+├── Marketing_Analytics_SQL_Data_Validation.sql
 ├── Marketing_Dashboard.pbix
 ├── README.md
 │
@@ -96,16 +140,14 @@ Marketing_Analytics/
 ├── dim_products.sql
 ├── fact_customer_journey.sql
 ├── fact_customer_reviews.sql
-├── fact_customer_reviews_with_se...
+├── fact_customer_reviews_with_sentiment.csv
 ├── fact_engagement.data.sql
 │
 ├── sentiment_analysis.py
-├── sentiment_categorization.png
+├── sentiment _categorization.png
 ├── sentiment_calculation.png
 └── sentiment_csv_output .png
 ```
-
-*Note: Some filenames are shortened because they were truncated in the GitHub screenshot. Verify their complete names in the repository before treating this as an exact file listing.*
 
 ---
 
@@ -167,43 +209,39 @@ SQL Server was used to prepare and analyze customer, product, customer journey, 
 
 *Combined customer information with geographic data using SQL JOIN operations to enrich the analysis.*
 
-**SQL File:** `dim_customers.sql`
-
-![SQL Customer Join](sql_analysis_customer.png)
+**SQL File:** [dim_customers.sql](dim_customers.sql)
 
 ### 2. Product Categorization
 
 *Categorized products into Low, Medium, and High price ranges using CASE statements to support product-level analysis.*
 
-**SQL File:** `dim_products.sql`
-
-![SQL Product Categorization](sql_analysis_product.png)
+**SQL File:** [dim_products.sql](dim_products.sql)
 
 ### 3. Customer Journey Cleaning
 
 *Used Common Table Expressions (CTEs) and ROW_NUMBER() to identify duplicate records in customer journey data.*
 
-**SQL File:** `fact_customer_journey.sql`
-
-![SQL Customer Journey](sql_analysis_journey.png)
+**SQL File:** [fact_customer_journey.sql](fact_customer_journey.sql)
 
 ### 4. Customer Review Analysis
 
 *Prepared customer review data for analyzing ratings and customer feedback.*
 
-**SQL File:** `fact_customer_reviews.sql`
+**SQL File:** [fact_customer_reviews.sql](fact_customer_reviews.sql)
 
 ### 5. Customer Engagement Data
 
 *Worked with engagement data to support the analysis of customer interactions and marketing performance.*
 
-**SQL File:** `fact_engagement.data.sql`
+**SQL File:** [fact_engagement.data.sql](fact_engagement.data.sql)
 
 ---
 
 ## Python Sentiment Analysis
 
 Python and Pandas were used to process customer review data and prepare sentiment information for dashboard reporting.
+
+**Python File:** [sentiment_analysis.py](sentiment_analysis.py)
 
 ### 1. Sentiment Calculation Logic
 
@@ -227,11 +265,13 @@ Categories include:
 
 *Sentiment scores were also grouped into buckets to support customer feedback analysis.*
 
-![Sentiment Categorization](https://github.com/As-01-Asma/Marketing_Analytics/blob/main/sentiment%20_categorization.png?raw=true)
+![Sentiment Categorization](<sentiment _categorization.png>)
 
 ### 3. CSV Output Preview
 
 *Exported the enriched dataset after sentiment analysis.*
+
+**Processed CSV File:** [fact_customer_reviews_with_sentiment.csv](fact_customer_reviews_with_sentiment.csv)
 
 The processed data includes fields such as:
 
@@ -245,7 +285,7 @@ The processed data includes fields such as:
 - SentimentCategory
 - SentimentBucket
 
-![CSV Output](https://github.com/As-01-Asma/Marketing_Analytics/blob/07f882f6d2120ae16cc00b0f0b3e33cb4b3cfe38/sentiment_csv_output%20.png)
+![CSV Output](<sentiment_csv_output .png>)
 
 ---
 
@@ -261,15 +301,24 @@ The processed data includes fields such as:
 
 **Data accuracy and consistency were checked by comparing SQL query results with Power BI dashboard data.**
 
+### Validation Activities
+
 - 🗄️ **SQL Record Count:** Used `COUNT(*)` to verify the total number of records in the SQL table.
 - 📊 **Power BI Cross-Verification:** Compared the SQL record count with the total displayed in the Power BI Matrix visual.
 - ✅ **Data Consistency Check:** Used this comparison to check whether the records represented in Power BI were consistent with the SQL data.
+
+### Validation Files
+
+- 🐍 [Python Data Validation Script](Marketing_Analytics_Python_Data_Validation.py)
+- 🗄️ [SQL Data Validation Queries](Marketing_Analytics_SQL_Data_Validation.sql)
 
 This validation step helped verify the consistency of the data used for dashboard reporting and marketing analysis.
 
 ---
 
 ## Power BI Dashboards
+
+**Power BI File:** [Marketing_Dashboard.pbix](Marketing_Dashboard.pbix)
 
 The Power BI report contains four dashboard pages covering overall marketing performance, conversion details, social media engagement, and customer reviews.
 
@@ -408,4 +457,3 @@ The Power BI report contains four dashboard pages covering overall marketing per
 - 🧠 Applied sentiment analysis to understand customer reviews and feedback.
 - 🔎 Performed SQL record-count validation and compared results with the Power BI Matrix visual to check data consistency.
 - 🚀 Developed interactive Power BI dashboards to communicate findings and support data-driven marketing decisions.
-- 
