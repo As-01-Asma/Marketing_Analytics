@@ -105,7 +105,7 @@ Marketing_Analytics/
 └── sentiment_csv_output .png
 ```
 
-*Note: Some filenames are shortened because they were truncated in the GitHub screenshot. Check their full names in the repository before treating this as an exact file listing.*
+*Note: Some filenames are shortened because they were truncated in the GitHub screenshot. Verify their complete names in the repository before treating this as an exact file listing.*
 
 ---
 
@@ -227,7 +227,7 @@ Categories include:
 
 *Sentiment scores were also grouped into buckets to support customer feedback analysis.*
 
-![Sentiment Categorization](sentiment_categorization.png)
+![Sentiment Categorization](https://github.com/As-01-Asma/Marketing_Analytics/blob/main/sentiment%20_categorization.png?raw=true)
 
 ### 3. CSV Output Preview
 
@@ -245,7 +245,7 @@ The processed data includes fields such as:
 - SentimentCategory
 - SentimentBucket
 
-![CSV Output](sentiment_csv_output%20.png)
+![CSV Output](https://github.com/As-01-Asma/Marketing_Analytics/blob/07f882f6d2120ae16cc00b0f0b3e33cb4b3cfe38/sentiment_csv_output%20.png)
 
 ---
 
@@ -259,7 +259,7 @@ The processed data includes fields such as:
 
 ## 🔍 Data Validation
 
-**Data accuracy and consistency were checked by comparing SQL query results with the Power BI dashboard data.**
+**Data accuracy and consistency were checked by comparing SQL query results with Power BI dashboard data.**
 
 - 🗄️ **SQL Record Count:** Used `COUNT(*)` to verify the total number of records in the SQL table.
 - 📊 **Power BI Cross-Verification:** Compared the SQL record count with the total displayed in the Power BI Matrix visual.
