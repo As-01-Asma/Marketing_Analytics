@@ -15,3 +15,25 @@ FROM dbo.customer_reviews
     REPLACE(ReviewText, '  ', ' ') AS ReviewText
 FROM 
     dbo.customer_reviews;  -- Specifies the source table from which to select the data
+
+
+
+
+-- Query to identify customer complaints related to pricing and delivery issues
+
+SELECT
+    CustomerName,  -- Selects the customer name
+    ReviewText,    -- Selects the customer's review
+    Rating         -- Selects the rating given by the customer
+
+FROM dbo.dim_customers  -- Specifies the customer table
+
+JOIN dbo.fact_customer_reviews  -- Joins the customer table with the review table
+
+    ON dim_customers.CustomerID = fact_customer_reviews.CustomerID
+    -- Matches CustomerID from both tables to retrieve the corresponding customer reviews
+
+WHERE
+    ReviewText LIKE '%expensive%'  -- Identifies reviews mentioning pricing issues
+    OR ReviewText LIKE '%slow%'    -- Identifies reviews mentioning slow delivery
+    OR ReviewText LIKE '%damaged%'; -- Identifies reviews mentioning damaged products
