@@ -1,4 +1,3 @@
-
 # 🟢📊💹⚡🌱 Marketing Analytics
 ### *Analyzing Marketing Performance, Customer Engagement, Conversion Trends, and Customer Feedback*
 
@@ -16,113 +15,124 @@
 
 | Resource | File |
 |---|---|
-| 📊 Interactive Power BI Dashboard | [Marketing Dashboard (.pbix)](Marketing_Dashboard.pbix) |
+| 📈 Power BI Dashboard | [Marketing Dashboard](Marketing_Dashboard.pbix) |
 | 🖼️ Dashboard Overview | [Dashboard 1](dashboard1.png) |
-| 📈 Conversion Details | [Dashboard 2](dashboard2.png) |
-| 📣 Social Media Details | [Dashboard 3](dashboard3.png) |
-| ⭐ Customer Review Details | [Dashboard 4](dashboard4.png) |
+| 🖼️ Conversion Details | [Dashboard 2](dashboard2.png) |
+| 🖼️ Social Media Details | [Dashboard 3](dashboard3.png) |
+| 🖼️ Customer Review Details | [Dashboard 4](dashboard4.png) |
 
 ### 🐍 3. Python & SQL Analysis
 
 | Resource | File |
 |---|---|
-| 🐍 Python Sentiment Analysis | [Sentiment Analysis Script](sentiment_analysis.py) |
+| 🐍 Python Sentiment Analysis | [sentiment_analysis.py](sentiment_analysis.py) |
 | 🗄️ Customer Dimension | [dim_customers.sql](dim_customers.sql) |
 | 🗄️ Product Dimension | [dim_products.sql](dim_products.sql) |
-| 🗄️ Customer Journey | [fact_customer_journey.sql](fact_customer_journey.sql) |
-| 🗄️ Customer Reviews | [fact_customer_reviews.sql](fact_customer_reviews.sql) |
-| 🗄️ Customer Engagement | [fact_engagement.data.sql](fact_engagement.data.sql) |
+| 🗄️ Customer Journey Fact | [fact_customer_journey.sql](fact_customer_journey.sql) |
+| 🗄️ Customer Reviews Fact | [fact_customer_reviews.sql](fact_customer_reviews.sql) |
+| 🗄️ Customer Engagement Fact | [fact_engagement.data.sql](fact_engagement.data.sql) |
 
-### 📁 4. Processed Data & Data Validation
-
-| Resource | File |
-|---|---|
-| 📄 Processed Sentiment Data | [Customer Reviews with Sentiment](fact_customer_reviews_with_sentiment.csv) |
-| 🐍 Python Data Validation | [Python Validation Script](Marketing_Analytics_Python_Data_Validation.py) |
-| 🗄️ SQL Data Validation | [SQL Validation Script](Marketing_Analytics_SQL_Data_Validation.sql) |
-
-### 🏗️ 5. Technical Documentation & Project Visuals
+### 📚 4. Marketing Dataset & SQL Reference
 
 | Resource | File |
 |---|---|
-| 🏗️ Project Architecture | [Architecture Diagram](architecture.png) |
-| 🧩 Data Model | [Data Model Diagram](data_model.png) |
-| 🧮 Sentiment Calculation | [Sentiment Calculation](sentiment_calculation.png) |
-| 🏷️ Sentiment Categorization | [Sentiment Categorization](<sentiment _categorization.png>) |
-| 📄 Sentiment CSV Output Preview | [CSV Output Preview](<sentiment_csv_output .png>) |
+| 📄 Marketing Dataset, Table Structures, Relationships & SQL Query Reference | [Marketing_Data_Set_.pdf](Marketing_Data_Set_.pdf) |
 
-### 📌 6. Repository Documentation
+### 🧹 5. Processed Data & Data Validation
 
 | Resource | File |
 |---|---|
-| 📖 Project README | [README.md](README.md) |
+| 📊 Processed Customer Reviews with Sentiment | [fact_customer_reviews_with_sentiment.csv](fact_customer_reviews_with_sentiment.csv) |
+| 🐍 Python Data Validation | [Marketing_Analytics_Python_Data_Validation.py](Marketing_Analytics_Python_Data_Validation.py) |
+| 🗄️ SQL Data Validation | [Marketing_Analytics_SQL_Data_Validation.sql](Marketing_Analytics_SQL_Data_Validation.sql) |
+
+### 🏗️ 6. Technical Documentation & Project Visuals
+
+| Resource | File |
+|---|---|
+| 🏗️ Project Architecture | [architecture.png](architecture.png) |
+| 📊 Data Model | [data_model.png](data_model.png) |
+| 🧮 Sentiment Calculation | [sentiment_calculation.png](sentiment_calculation.png) |
+| 📌 Sentiment Categorization | [sentiment _categorization.png](sentiment%20_categorization.png) |
+| 📄 Sentiment CSV Output | [sentiment_csv_output .png](sentiment_csv_output%20.png) |
+
+### 📖 7. Repository Documentation
+
+| Resource | File |
+|---|---|
+| 📘 Project README | [README.md](README.md) |
 
 ---
 
 ## 📑 Table of Contents
 
-- 🗂️ [Project Overview](#project-overview)
-- 📌 [Business Problem Statement](#business-problem-statement)
-- 🛠️ [Tools & Technologies](#tools--technologies)
-- 🧱 [Project Structure](#project-structure)
-- 🏗️ [Architecture](#architecture)
-- 🔄 [Project Workflow](#project-workflow)
-- 💾 [SQL Data Acquisition & Analysis](#sql-data-acquisition--analysis)
-- 🐍 [Python Sentiment Analysis](#python-sentiment-analysis)
-- 🧩 [Data Modeling Diagram](#data-modeling-diagram)
-- 🔍 [Data Validation](#data-validation)
-- 📊 [Power BI Dashboards](#power-bi-dashboards)
-- 🔎 [Key Insights](#key-insights)
-- 💡 [Business Recommendations](#business-recommendations)
-- 💼 [Business Value](#business-value)
-- ✅ [Conclusion](#conclusion)
+1. [Project Overview](#-project-overview)
+2. [Business Problem Statement](#-business-problem-statement)
+3. [Tools & Technologies](#-tools--technologies)
+4. [Project Structure](#-project-structure)
+5. [Architecture](#-architecture)
+6. [Project Workflow](#-project-workflow)
+7. [SQL Data Acquisition & Analysis](#-sql-data-acquisition--analysis)
+8. [Python Sentiment Analysis](#-python-sentiment-analysis)
+9. [Data Modeling Diagram](#-data-modeling-diagram)
+10. [Data Validation](#-data-validation)
+11. [Power BI Dashboards](#-power-bi-dashboards)
+12. [Key Insights](#-key-insights)
+13. [Business Recommendations](#-business-recommendations)
+14. [Business Value](#-business-value)
+15. [Conclusion](#-conclusion)
 
 ---
 
-## 🗂️ Project Overview
+## 📊 Project Overview
 
-This project analyzes marketing performance across **10,127 records covering 3 years** to understand customer engagement, conversion behavior, and customer feedback.
+The **Marketing Analytics Project** analyzes marketing performance across **10,127 records covering 3 years**.
 
-The analysis focuses on identifying marketing trends, evaluating campaign performance, understanding customer journey drop-offs, and analyzing customer reviews using sentiment analysis.
+The project focuses on understanding customer engagement, conversion behavior, and customer feedback through SQL, Python, and Power BI.
+
+It examines marketing trends, campaign performance, customer journey drop-offs, and customer review sentiment to identify meaningful business insights.
 
 ### 🎯 Project Objectives
 
-- 📊 Analyze overall marketing performance.
-- 📈 Understand monthly and product-level conversion trends.
-- 👥 Evaluate customer engagement through views, clicks, and likes.
-- 🔄 Identify customer journey drop-offs.
-- 🧠 Analyze customer feedback using sentiment analysis.
-- 💡 Generate actionable insights to support marketing decisions.
+- Analyze overall marketing performance.
+- Identify monthly and product-level conversion trends.
+- Evaluate customer engagement through views, clicks, and likes.
+- Understand customer journey drop-offs.
+- Analyze customer feedback using sentiment analysis.
+- Generate actionable business insights and recommendations.
 
-### 📊 Key Business Metrics
+### 📌 Key Business Metrics
 
-- 📁 **Marketing Records:** 10,127
-- 📅 **Analysis Period:** 3 Years
-- 📈 **Overall Conversion Rate:** 9.6%
-- 👀 **Total Views:** Approximately 9.08 million
-- 🖱️ **Total Clicks:** Approximately 1.79 million
-- ❤️ **Total Likes:** Approximately 414K
-- 📊 **Click-Through Rate:** 19.66%
-- ⭐ **Average Customer Rating:** 3.69/5
+| Metric | Value |
+|---|---:|
+| Marketing Records | 10,127 |
+| Analysis Period | 3 Years |
+| Overall Conversion Rate | 9.6% |
+| Total Views | Approx. 9.08 Million |
+| Total Clicks | Approx. 1.79 Million |
+| Total Likes | Approx. 414K |
+| Click-Through Rate (CTR) | 19.66% |
+| Average Customer Rating | 3.69 / 5 |
 
 ---
 
-## 📌 Business Problem Statement
+## 🎯 Business Problem Statement
 
-### 🏢 Online Retail Business Problem
+An online retail business was experiencing reduced customer engagement and conversion despite running marketing campaigns.
 
-An online retail business was experiencing reduced customer engagement and conversion rates despite launching several marketing campaigns.
+The business needed to understand which factors were affecting marketing performance and customer purchasing behavior.
 
-The objective was to analyze marketing performance and identify opportunities to improve campaign effectiveness.
+### Key Business Challenges
 
-### 🔎 Key Business Challenges
+- Reduced customer engagement across marketing channels.
+- Decreased conversion performance.
+- Difficulty evaluating marketing effectiveness.
+- Limited understanding of customer feedback and satisfaction.
+- Customer drop-offs during the purchase journey.
 
-- 📉 **Reduced Customer Engagement:** Customer interactions with the website and marketing content had declined.
-- 🔻 **Decreased Conversion Rates:** Fewer website visitors were converting into paying customers.
-- 💰 **Marketing Effectiveness:** Understanding whether marketing activities were generating meaningful engagement and conversions.
-- 🗣️ **Customer Feedback Analysis:** Understanding customer opinions about products and services through reviews and sentiment analysis.
+### Project Objective
 
-**🎯 Business Objective:** Identify performance trends, understand customer behavior, and provide data-driven recommendations to improve marketing effectiveness.
+To analyze marketing data, identify performance trends, understand customer behavior, and provide data-driven recommendations to improve marketing effectiveness and customer engagement.
 
 ---
 
@@ -130,26 +140,25 @@ The objective was to analyze marketing performance and identify opportunities to
 
 | Tool / Technology | Purpose |
 |---|---|
-| 🐍 Python | Data extraction, cleaning, enrichment, and sentiment analysis |
-| 🐼 Pandas | Data manipulation and transformation |
-| 🧠 NLTK (VADER) | Customer review sentiment analysis |
-| 🔌 pyodbc | Python connection to SQL Server |
-| 🗄️ SQL Server | Data storage, joins, data preparation, and business analysis |
-| 💻 VS Code | Python development environment |
-| 📁 CSV Files | Processed data export |
-| 📊 Power BI | Data modeling, DAX measures, dashboards, and visualizations |
-| 🔍 Data Validation | SQL record-count verification and Power BI Matrix cross-checking |
+| Python | Data extraction, cleaning, enrichment, and sentiment analysis |
+| Pandas | Data manipulation and transformation |
+| NLTK (VADER) | Customer review sentiment analysis |
+| pyodbc | Python connection to SQL Server |
+| SQL Server | Data storage, joins, data preparation, and business analysis |
+| VS Code | Python development environment |
+| CSV Files | Processed data export |
+| Power BI | Data modeling, DAX, dashboards, and visualizations |
+| Data Validation | SQL record-count verification and Power BI Matrix cross-checking |
 
 ---
 
-## 🧱 Project Structure
-
-The repository files are maintained directly in the main project directory.
+## 📁 Project Structure
 
 ```text
 Marketing_Analytics/
 │
 ├── Marketing Analytics Business Case.pptx
+├── Marketing_Data_Set_.pdf
 ├── Marketing_Analytics_Python_Data_Validation.py
 ├── Marketing_Analytics_SQL_Data_Validation.sql
 ├── Marketing_Dashboard.pbix
@@ -179,337 +188,386 @@ Marketing_Analytics/
 
 ## 🏗️ Architecture
 
-*Illustrates how SQL Server, Python, processed CSV data, and Power BI are connected for marketing performance analytics.*
+The project follows an integrated data analytics workflow:
 
-![🏗️ Architecture](architecture.png)
+**SQL Server → SQL Data Preparation → Python (Pandas & Sentiment Analysis) → Processed CSV Data → Power BI (Data Modeling & Dashboards) → Data Validation → Business Insights & Recommendations**
 
-### 🔄 Architecture Workflow
-
-```text
-🗄️ SQL Server Data
-        ↓
-🗄️ SQL Data Preparation
-        ↓
-🐍 Python (Pandas & Sentiment Analysis)
-        ↓
-📄 Processed CSV Data
-        ↓
-📊 Power BI (Data Modeling & Dashboards)
-        ↓
-🔍 Data Validation
-        ↓
-💡 Business Insights & Recommendations
-```
+![Project Architecture](architecture.png)
 
 ---
 
 ## 🔄 Project Workflow
 
-🟢 **Start: SQL Server Data**
+### 1. SQL Server Data
 
-        │
-        ▼
+Marketing data is stored and prepared in SQL Server.
 
-🗄️ **SQL Data Preparation**
-- Customer and product tables
-- Customer journey and review data
-- SQL joins and business queries
+### 2. SQL Data Preparation
 
-        │
-        ▼
+- Customer and product data preparation.
+- Customer journey and review analysis.
+- SQL joins and business queries.
+- Data cleaning and duplicate identification.
 
-🐍 **Python (Pandas)**
-- Data cleaning and transformation
-- Customer review processing
-- Sentiment calculation and categorization
+### 3. Python & Pandas
 
-        │
-        ▼
+- Data cleaning and transformation.
+- Customer review processing.
+- Sentiment calculation.
+- Sentiment categorization.
 
-📄 **Processed CSV Export**
-- Export enriched sentiment data
-- Prepare data for Power BI analysis
+### 4. Processed CSV Export
 
-        │
-        ▼
+- Export enriched customer review data.
+- Prepare processed data for Power BI analysis.
 
-📊 **Power BI**
-- Connect SQL data and processed CSV
-- Create data model and relationships
-- Develop calculated measures and KPIs
+### 5. Power BI
 
-        │
-        ▼
+- Connect SQL Server and processed CSV data.
+- Build data models and relationships.
+- Create DAX measures and KPIs.
+- Develop interactive dashboards.
 
-🔍 **Data Validation**
-- Verify SQL record count using `COUNT(*)`
-- Compare SQL record count with Power BI Matrix total
-- Check data consistency
+### 6. Data Validation
 
-        │
-        ▼
+- Verify record counts using SQL `COUNT(*)`.
+- Compare SQL record counts with Power BI Matrix totals.
+- Check data consistency.
 
-🎯 **Final Output: Interactive Dashboards & Business Insights**
+### 7. Final Output
+
+Interactive dashboards, marketing performance insights, and business recommendations.
 
 ---
 
-## 💾 SQL Data Acquisition & Analysis
+## 🗄️ SQL Data Acquisition & Analysis
 
-SQL Server was used to prepare and analyze customer, product, customer journey, review, and engagement data.
+SQL Server is used to prepare and analyze customer, product, customer journey, customer review, and customer engagement data.
 
-### 1️⃣ Customer & Geography Data Join
+### 📚 Marketing Dataset & SQL Reference
 
-*Combined customer information with geographic data using SQL JOIN operations to enrich the analysis.*
+The **Marketing_Data_Set_.pdf** file provides an additional reference for understanding the marketing dataset and its SQL structure.
 
-**🗄️ SQL File:** [dim_customers.sql](dim_customers.sql)
+It includes:
 
-### 2️⃣ Product Categorization
+- Table structures and column names.
+- Sample records from the tables.
+- Relationships between tables.
+- SQL queries to inspect table columns and records.
+- Reference SQL queries demonstrating JOIN operations.
 
-*Categorized products into Low, Medium, and High price ranges using CASE statements to support product-level analysis.*
+This reference helps identify which tables are available, understand their columns, and find matching columns that can be used to connect related tables.
 
-**🗄️ SQL File:** [dim_products.sql](dim_products.sql)
+It is also useful for practicing SQL JOIN concepts and preparing for interview questions involving multiple tables and relationships.
 
-### 3️⃣ Customer Journey Cleaning
+### 1. Customer & Geography Data Join
 
-*Used Common Table Expressions (CTEs) and ROW_NUMBER() to identify duplicate records in customer journey data.*
+JOIN operations are used to combine customer information with geographical details to support customer analysis.
 
-**🗄️ SQL File:** [fact_customer_journey.sql](fact_customer_journey.sql)
+**SQL File:** `dim_customers.sql`
 
-### 4️⃣ Customer Review Analysis
+### 2. Product Categorization
 
-*Prepared customer review data for analyzing ratings and customer feedback.*
+SQL `CASE` statements are used to categorize products based on price into:
 
-**🗄️ SQL File:** [fact_customer_reviews.sql](fact_customer_reviews.sql)
+- Low
+- Medium
+- High
 
-### 5️⃣ Customer Engagement Data
+**SQL File:** `dim_products.sql`
 
-*Worked with engagement data to support the analysis of customer interactions and marketing performance.*
+### 3. Customer Journey Cleaning
 
-**🗄️ SQL File:** [fact_engagement.data.sql](fact_engagement.data.sql)
+CTEs and `ROW_NUMBER()` are used to identify duplicate records and support customer journey data preparation.
+
+**SQL File:** `fact_customer_journey.sql`
+
+### 4. Customer Review Analysis
+
+Customer ratings and review information are prepared for further sentiment analysis.
+
+**SQL File:** `fact_customer_reviews.sql`
+
+### 5. Customer Engagement Data
+
+Customer interactions and marketing performance data are prepared for engagement analysis.
+
+**SQL File:** `fact_engagement.data.sql`
 
 ---
 
 ## 🐍 Python Sentiment Analysis
 
-Python and Pandas were used to process customer review data and prepare sentiment information for dashboard reporting.
+Python and Pandas are used to process customer reviews and perform sentiment analysis.
 
-**🐍 Python File:** [sentiment_analysis.py](sentiment_analysis.py)
+**Python File:** `sentiment_analysis.py`
 
-### 1️⃣ Sentiment Calculation Logic
+### NLTK VADER Sentiment Analysis
 
-*Calculated sentiment scores for customer reviews using NLTK VADER.*
+NLTK VADER is used to calculate sentiment scores for customer reviews.
 
-*Scores range from -1 (most negative) to +1 (most positive).*
+Sentiment scores range from **-1 to +1**.
 
-![🧮 Sentiment Calculation](sentiment_calculation.png)
+The reviews are categorized into five sentiment groups:
 
-### 2️⃣ Sentiment Categorization & Bucketing
+- Positive
+- Mixed Positive
+- Neutral
+- Mixed Negative
+- Negative
 
-*Categorized customer reviews using sentiment scores and ratings.*
+Sentiment scores are also grouped into buckets to support further analysis.
 
-**Sentiment Categories:**
+### Processed Output
 
-- 😊 Positive
-- 🙂 Mixed Positive
-- 😐 Neutral
-- ⚠️ Mixed Negative
-- ❌ Negative
+The processed customer review data is exported into:
 
-*Sentiment scores were also grouped into buckets to support customer feedback analysis.*
+`fact_customer_reviews_with_sentiment.csv`
 
-![🏷️ Sentiment Categorization](<sentiment _categorization.png>)
+### Key Fields
 
-### 3️⃣ CSV Output Preview
+| Column | Description |
+|---|---|
+| ReviewID | Unique review identifier |
+| CustomerID | Customer identifier |
+| ProductID | Product identifier |
+| ReviewDate | Review date |
+| Rating | Customer rating |
+| ReviewText | Customer review |
+| SentimentScore | Calculated sentiment score |
+| SentimentCategory | Sentiment classification |
+| SentimentBucket | Grouped sentiment score |
 
-*Exported the enriched dataset after sentiment analysis.*
+### Sentiment Analysis Process
 
-**📄 Processed CSV File:** [fact_customer_reviews_with_sentiment.csv](fact_customer_reviews_with_sentiment.csv)
+![Sentiment Calculation](sentiment_calculation.png)
 
-**Key Fields:**
+![Sentiment Categorization](sentiment%20_categorization.png)
 
-- ReviewID
-- CustomerID
-- ProductID
-- ReviewDate
-- Rating
-- ReviewText
-- SentimentScore
-- SentimentCategory
-- SentimentBucket
+### Processed CSV Output
 
-![📄 CSV Output](<sentiment_csv_output .png>)
-
----
-
-## 🧩 Data Modeling Diagram
-
-*Shows the relationships between SQL tables, processed CSV data, and the Power BI data model used for dashboard calculations.*
-
-![🧩 Data Model](data_model.png)
+![Sentiment CSV Output](sentiment_csv_output%20.png)
 
 ---
 
-## 🔍 Data Validation
+## 📊 Data Modeling Diagram
 
-Data accuracy and consistency were checked by comparing SQL query results with Power BI dashboard data.
+The data model illustrates how SQL tables and processed CSV data are organized and connected for Power BI reporting and analysis.
 
-### ✅ Validation Activities
+It helps understand the relationships between the datasets used in the project.
 
-- 🗄️ **SQL Record Count:** Used `COUNT(*)` to verify the total number of records in the SQL table.
-- 📊 **Power BI Cross-Verification:** Compared the SQL record count with the total displayed in the Power BI Matrix visual.
-- 🔍 **Data Consistency Check:** Used this comparison to check whether the records represented in Power BI were consistent with the SQL data.
-
-### 📂 Validation Files
-
-- 🐍 [Python Data Validation Script](Marketing_Analytics_Python_Data_Validation.py)
-- 🗄️ [SQL Data Validation Queries](Marketing_Analytics_SQL_Data_Validation.sql)
-
-This validation step helped verify the consistency of the data used for dashboard reporting and marketing analysis.
+![Data Model](data_model.png)
 
 ---
 
-## 📊 Power BI Dashboards
+## ✅ Data Validation
 
-**📂 Power BI File:** [Marketing_Dashboard.pbix](Marketing_Dashboard.pbix)
+Data validation is performed to verify the consistency of the data used for dashboard reporting and analysis.
 
-The Power BI report contains four dashboard pages covering overall marketing performance, conversion details, social media engagement, and customer reviews.
+### Validation Process
 
-### 1️⃣ Overview Dashboard
+1. Use SQL `COUNT(*)` to calculate the total number of records.
+2. Compare the SQL record count with the total displayed in the Power BI Matrix visual.
+3. Verify that the record counts match.
+4. Check the consistency of the data used in reporting.
 
-![📊 Overview Dashboard](dashboard1.png)
+### Validation Files
 
-📌 **Purpose:** Understand the overall marketing performance and customer feedback.
+| File | Purpose |
+|---|---|
+| `Marketing_Analytics_Python_Data_Validation.py` | Python data validation |
+| `Marketing_Analytics_SQL_Data_Validation.sql` | SQL record-count validation |
 
-👥 **Focus:** Conversion rate, customer engagement, and average customer rating.
-
-🎯 **Goal:** Evaluate how customers interact with marketing activities and how many eventually make purchases.
-
-#### 📈 Dashboard Insights
-
-- 📊 **Overall Conversion Rate:** 9.6%.
-- 👀 **Total Views:** Approximately 9.08 million.
-- 🖱️ **Total Clicks:** Approximately 1.79 million.
-- ❤️ **Total Likes:** Approximately 414K.
-- ⭐ **Average Customer Rating:** 3.69 out of 5.
-- 📅 **Monthly Conversion Trend:** January recorded approximately 17.3%, while October recorded approximately 6.1%.
-
-**💡 Key Takeaway:** The dashboard provides an overall view of marketing performance and highlights conversion and customer engagement trends.
-
-### 2️⃣ Conversion Details Dashboard
-
-![📈 Conversion Dashboard](dashboard2.png)
-
-📌 **Purpose:** Understand how customers move through the purchase journey and identify conversion patterns.
-
-👥 **Focus:** Monthly and product-wise conversion rates, customer journey actions, and purchase drop-offs.
-
-🎯 **Goal:** Identify high-performing products, low-performing periods, and opportunities to improve conversions.
-
-#### 📈 Dashboard Insights
-
-- 🔄 **Conversion Funnel:** Identified a 28.9% drop-off before purchase, with an overall purchase conversion rate of approximately 9.6%.
-- 📅 **Monthly Conversion:** January recorded approximately 17.31%, compared with 6.15% in October.
-- 📈 **Conversion Growth:** Measured 181.46% relative conversion growth from October to January.
-- 🏆 **Top Product Conversion Rates:** Hockey Stick (15.5%), Ski Boots (14.6%), and Baseball Glove (13.7%).
-- 📉 **Low-Performing Products:** Swim Goggles (5.6%) and Running Shoes (6.3%) recorded lower conversion rates.
-- 🏄 **Surfboard:** Identified 150% month-over-month growth in May.
-- 🎿 **Ski Boots:** Identified 100% month-over-month growth in January.
-
-**💡 Key Takeaway:** Seasonal and product-level conversion analysis helped identify peak periods, underperforming products, and opportunities for targeted promotions.
-
-### 3️⃣ Social Media Details Dashboard
-
-![📣 Social Media Dashboard](dashboard3.png)
-
-📌 **Purpose:** Evaluate marketing engagement and understand how customers interact with different content types.
-
-👥 **Focus:** Views, clicks, likes, monthly engagement trends, and content-type performance.
-
-🎯 **Goal:** Identify effective marketing content and improve engagement strategies.
-
-#### 📈 Dashboard Insights
-
-- 👀 **Total Views:** 9,079,276.
-- 🖱️ **Total Clicks:** 1,785,010.
-- ❤️ **Total Likes:** 414,122.
-- 📊 **Click-Through Rate:** 19.66%.
-- 📝 **Highest-Performing Content:** Blog Content generated the highest engagement among the compared content types.
-- 📉 **Engagement Trend:** Views and clicks showed a declining trend across the year.
-- 📅 **Product-Level Engagement:** Compared monthly views across different products to understand changes in customer attention.
-
-**💡 Key Takeaway:** The analysis highlighted Blog Content as the strongest engagement channel and identified declining views and clicks as areas requiring attention.
-
-### 4️⃣ Customer Review Details Dashboard
-
-![⭐ Customer Review Dashboard](dashboard4.png)
-
-📌 **Purpose:** Understand customer satisfaction through product ratings and review sentiment.
-
-👥 **Focus:** Rating distribution, sentiment categories, review trends, and customer feedback.
-
-🎯 **Goal:** Identify customer satisfaction patterns and areas for product or service improvement.
-
-#### 📈 Dashboard Insights
-
-- ⭐ **Average Customer Rating:** 3.69 out of 5.
-- 😊 **Positive Reviews:** 840.
-- ❌ **Negative Reviews:** 226.
-- ⚠️ **Mixed Negative Reviews:** 196.
-- 🙂 **Mixed Positive Reviews:** 86.
-- 😐 **Neutral Reviews:** 15.
-- 📊 **Rating Distribution:** Analyzed customer reviews across 1-star to 5-star ratings.
-- 🧠 **Sentiment Analysis:** Used Python NLTK VADER to categorize customer feedback.
-
-**💡 Key Takeaway:** Sentiment analysis helped identify positive and negative feedback patterns, providing insights into customer satisfaction and areas for improvement.
+This validation process helps ensure that the data used in Power BI is consistent with the source data.
 
 ---
 
-## 🔎 Key Insights
+## 📈 Power BI Dashboards
 
-- 📊 **Marketing Data Analysis:** Analyzed 10,127 marketing records across 3 years to understand marketing performance and seasonal trends.
-- 📈 **Conversion Growth:** Measured 181.46% relative conversion growth from October (6.15%) to January (17.31%).
-- 🔻 **Customer Journey:** Identified a 28.9% drop-off rate before purchase.
-- 📣 **Content Engagement:** Evaluated a 19.66% CTR, identifying Blog Content as the highest-performing engagement channel.
-- 🧠 **Customer Sentiment:** Analyzed customer feedback, identifying 840 positive and 226 negative reviews.
-- 🏄 **Product Performance:** Identified Surfboard (150% month-over-month growth in May) and Ski Boots (100% month-over-month growth in January) as strong product performers.
-- 📉 **Engagement Trend:** Observed declining views and clicks across the year, highlighting an opportunity to improve customer engagement.
+The Power BI dashboard contains **four pages** covering overall marketing performance, conversion details, social media engagement, and customer reviews.
+
+**Power BI File:** `Marketing_Dashboard.pbix`
+
+### 1. Overview Dashboard
+
+![Overview Dashboard](dashboard1.png)
+
+**Purpose:** Understand overall marketing performance and customer feedback.
+
+**Key Focus Areas:**
+
+- Overall conversion performance.
+- Customer engagement.
+- Average customer rating.
+- Marketing interactions and purchases.
+
+**Key Metrics:**
+
+| Metric | Value |
+|---|---:|
+| Conversion Rate | 9.6% |
+| Views | 9.08 Million |
+| Clicks | 1.79 Million |
+| Likes | 414K |
+| Average Rating | 3.69 / 5 |
+
+**Additional Insight:**
+
+- January recorded approximately 17.3% conversion.
+- October recorded approximately 6.1% conversion.
+
+**Key Takeaway:** Provides an overall view of marketing performance, conversion, and customer engagement.
+
+### 2. Conversion Details Dashboard
+
+![Conversion Details](dashboard2.png)
+
+**Purpose:** Analyze the customer purchase journey and conversion performance.
+
+**Key Focus Areas:**
+
+- Monthly conversion trends.
+- Product-level conversion rates.
+- Customer journey actions and drop-offs.
+- Purchase performance.
+
+**Key Metrics & Insights:**
+
+| Metric / Insight | Value |
+|---|---:|
+| Funnel Drop-off | 28.9% |
+| Purchase Conversion Rate | 9.6% |
+| January Conversion | 17.31% |
+| October Conversion | 6.15% |
+| Relative Conversion Growth | 181.46% |
+
+**Product-Level Insights:**
+
+| Product | Conversion Performance |
+|---|---:|
+| Hockey Stick | 15.5% |
+| Ski Boots | 14.6% |
+| Baseball Glove | 13.7% |
+| Swim Goggles | 5.6% |
+| Running Shoes | 6.3% |
+
+**Additional Monthly Growth Insights:**
+
+- Surfboard recorded 150% month-over-month growth in May.
+- Ski Boots recorded 100% month-over-month growth in January.
+
+**Key Takeaway:** Identifies seasonal and product-level conversion trends that can support targeted promotions and marketing strategies.
+
+### 3. Social Media Details Dashboard
+
+![Social Media Details](dashboard3.png)
+
+**Purpose:** Evaluate customer engagement across marketing content.
+
+**Key Metrics:**
+
+| Metric | Value |
+|---|---:|
+| Total Views | 9,079,276 |
+| Total Clicks | 1,785,010 |
+| Total Likes | 414,122 |
+| Click-Through Rate (CTR) | 19.66% |
+
+**Key Insights:**
+
+- Blog Content recorded the highest engagement.
+- Views and clicks showed a declining trend across the year.
+- Monthly views by product help identify engagement patterns.
+
+**Key Takeaway:** Blog Content is the strongest engagement channel, while declining views and clicks require attention.
+
+### 4. Customer Review Details Dashboard
+
+![Customer Review Details](dashboard4.png)
+
+**Purpose:** Understand customer satisfaction through review ratings and sentiment analysis.
+
+**Average Customer Rating:** 3.69 / 5
+
+**Sentiment Distribution:**
+
+| Sentiment Category | Review Count |
+|---|---:|
+| Positive | 840 |
+| Negative | 226 |
+| Mixed Negative | 196 |
+| Mixed Positive | 86 |
+| Neutral | 15 |
+
+**Key Focus Areas:**
+
+- Customer rating distribution from 1 to 5 stars.
+- Positive and negative customer feedback.
+- Sentiment patterns using NLTK VADER.
+
+**Key Takeaway:** Sentiment analysis helps identify customer satisfaction patterns and areas that may require improvement.
 
 ---
 
-## 💡 Business Recommendations
+## 💡 Key Insights
 
-- 🎯 **Improve Conversion Performance:** Investigate customer journey drop-offs and optimize the purchase process.
-- 📅 **Plan Seasonal Campaigns:** Use January's stronger conversion performance to plan targeted campaigns during peak periods.
-- 🏄 **Promote High-Performing Products:** Prioritize products such as Surfboard and Ski Boots during their stronger performance periods.
-- 📉 **Improve Low-Performing Products:** Review product-level conversion trends to identify opportunities for better promotions.
-- ✍️ **Strengthen Content Strategy:** Focus on Blog Content, the highest-performing engagement channel.
-- 🗣️ **Improve Customer Feedback:** Analyze negative and mixed-negative reviews to identify recurring customer concerns.
-- 📊 **Monitor Engagement Trends:** Investigate declining views and clicks and adjust marketing strategies accordingly.
-
----
-
-## 💼 Business Value
-
-- 📊 Provides visibility into marketing performance across conversion, engagement, and customer feedback.
-- 📈 Helps identify seasonal conversion trends and high-performing products.
-- 🎯 Supports targeted campaign planning and product prioritization.
-- 👥 Improves understanding of customer engagement and purchasing behavior.
-- 🧠 Uses sentiment analysis to identify customer satisfaction patterns.
-- 🔍 Supports data reliability through SQL record-count validation and Power BI Matrix cross-verification.
-- 💰 Supports more informed marketing decisions and campaign optimization.
+- The project analyzes **10,127 marketing records across 3 years**.
+- Conversion increased from 6.15% in October to 17.31% in January, representing 181.46% relative growth.
+- A 28.9% drop-off was observed before purchase.
+- Overall CTR was 19.66%, with Blog Content recording the highest engagement.
+- Customer reviews included 840 positive reviews and 226 negative reviews.
+- Surfboard recorded 150% month-over-month growth in May.
+- Ski Boots recorded 100% month-over-month growth in January.
+- Views and clicks showed a declining trend across the year.
 
 ---
 
-## ✅ Conclusion
+## 🚀 Business Recommendations
 
-This project demonstrates how **Python, SQL Server, and Power BI** can be integrated to analyze marketing performance and transform raw data into actionable business insights.
+Based on the analysis, the following recommendations can help improve marketing performance:
 
-- 🧭 Analyzed 10,127 marketing records across three years.
-- 🔍 Examined customer journeys, conversion trends, marketing engagement, and customer feedback.
-- 📈 Identified 181.46% relative conversion growth from October to January and a 28.9% drop-off before purchase.
-- 📣 Evaluated a 19.66% CTR and identified Blog Content as the highest-performing engagement channel.
-- 🧠 Applied sentiment analysis to understand customer reviews and feedback.
-- 🔎 Performed SQL record-count validation and compared results with the Power BI Matrix visual to check data consistency.
-- 🚀 Developed interactive Power BI dashboards to communicate findings and support data-driven marketing decisions.
+1. **Reduce Customer Journey Drop-offs:** Investigate where customers leave the purchase journey and improve the purchasing experience.
 
-Overall, this project demonstrates practical skills in data preparation, SQL analysis, Python-based sentiment analysis, data validation, dashboard development, and business insight generation.
+2. **Plan Seasonal Campaigns:** Use January's higher conversion performance to plan seasonal marketing campaigns.
+
+3. **Prioritize High-Performing Products:** Focus on products such as Surfboard and Ski Boots during their stronger performance periods.
+
+4. **Improve Low-Performing Products:** Use targeted promotions and marketing strategies to improve products with lower conversion rates.
+
+5. **Strengthen Blog Content:** Continue investing in Blog Content because it recorded the highest engagement.
+
+6. **Improve Customer Satisfaction:** Review negative and mixed-negative feedback to identify product or service improvement opportunities.
+
+7. **Monitor Declining Engagement:** Track views and clicks regularly and identify ways to improve customer interactions.
+
+---
+
+## 📌 Business Value
+
+This project provides useful business insights by:
+
+- Improving visibility into marketing conversion and customer engagement.
+- Identifying seasonal trends and high-performing products.
+- Supporting targeted marketing campaigns and product prioritization.
+- Understanding customer engagement and purchasing behavior.
+- Identifying customer satisfaction patterns through sentiment analysis.
+- Improving confidence in reporting through SQL record-count validation and Power BI Matrix cross-checking.
+- Supporting more informed business decisions and marketing campaign optimization.
+
+---
+
+## 🎯 Conclusion
+
+The Marketing Analytics Project integrates **SQL Server, Python, and Power BI** to analyze marketing performance across **10,127 records covering 3 years**.
+
+The analysis covers customer journey behavior, conversion trends, social media engagement, and customer feedback.
+
+Key findings include:
+
+- 181.46% relative conversion growth from October to January.
+- 28.9% customer journey drop-off before purchase.
+- 19.66% click-through rate, with Blog Content recording the highest engagement.
+- Customer review sentiment analysis using NLTK VADER.
+- Data consistency checks using SQL record counts and Power BI Matrix validation.
+
+The project delivers interactive dashboards and actionable business recommendations while demonstrating practical skills in data preparation, SQL analysis, Python-based sentiment analysis, data validation, Power BI reporting, and business insight generation.
